@@ -9,6 +9,16 @@ interface ResumeModalProps {
 
 const EXPERIENCE_SUMMARY = [
   {
+    role: 'Assistant Event Curator & Graphic Designer',
+    org: 'Launch Event - Loop Cabs · That Yellow Company',
+    date: 'Dec 2026',
+  },
+  {
+    role: 'Assistant Art Director',
+    org: 'Advertisement - R for Rabbit · Videowala Productions',
+    date: 'Dec 2026',
+  },
+  {
     role: 'On-ground Set Execution',
     org: 'The Garbo Event Marketing · That Yellow Company',
     date: 'Oct 2026',
@@ -118,9 +128,11 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               About
             </h4>
             <p className="text-white/95 leading-relaxed text-xs sm:text-sm">
-              Communication Design student driven by research, visual storytelling,
-              and intentional design—turning deep conceptual exploration into clear,
-              engaging visuals.
+              I’m a Communication Design student driven by research, visual
+              storytelling and intentional design. I’m naturally curious and
+              enjoy diving deep into concepts, exploring ideas and finding ways
+              to turn my thoughts into clear and engaging visuals and I enjoy
+              learning through the process of creating.
             </p>
           </div>
 
@@ -182,6 +194,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 </p>
                 <p className="text-[11px] sm:text-xs text-white/75">
                   Indus University, Ahmedabad
+                </p>
+                <p className="text-[11px] sm:text-xs text-white/75 mt-0.5">
+                  CGPA - 9.41
                 </p>
               </div>
               <span className="text-[11px] font-medium text-[#FEBC00] shrink-0">

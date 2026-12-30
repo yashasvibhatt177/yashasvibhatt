@@ -1,4 +1,4 @@
-const RESUME_PDF_URL = '/assets/aistudio/cv_7f5e86b4.pdf';
+const RESUME_PDF_URL = '/assets/aistudio/cv_9478f632.pdf';
 const RESUME_DOWNLOAD_FILENAME = 'Yashasvi_Bhatt_Resume.pdf';
 
 export async function downloadResumePdf(): Promise<void> {
